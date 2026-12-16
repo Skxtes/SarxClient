@@ -1,0 +1,14 @@
+{
+  "name": "Sarx Light",
+  "colors": {
+    "light": true,
+    "page": "#F5D7DA",
+    "page_elevated": "#F9E1E4",
+    "card": "#FCE9EB",
+    "component": "#FFF0F1",
+    "border": "#A3A3A34D",
+    "text": "#000000",
+    "text_secondary": "#5F4549",
+    "accent": "#C80E1F"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Sarx Dark",
+  "colors": {
+    "light": false,
+    "page": "#140A0B",
+    "page_elevated": "#1B0E10",
+    "card": "#251315",
+    "component": "#251315",
+    "border": "#FFFFFF1A",
+    "text": "#FFE6E8",
+    "text_secondary": "#9A7C80",
+    "accent": "#F61528"
+  }
+}
